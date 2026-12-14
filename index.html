@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for the Megha Institute of Engineering and Technology for Womens Fest 2026. Join future leaders in Business Quizzes, Case Studies, and more.">
+    <title>MIETW Fest 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="college-logo.png" alt="MIETW Logo" class="college-logo-img">
+                MIETW <span>Fest</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="badge">April 1, 2026</div>
+            <h3 style="color: var(--primary-blue); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 1px; font-size: 1.1rem;">Megha Institute of Engineering and Technology for Womens</h3>
+            <h1>Management <span class="gold-text">Fest 2026</span></h1>
+            <p>Empowering Future Leaders. Join the biggest, most interactive management festival of the year. Compete, learn, and grow with top minds.</p>
+            <div class="hero-buttons">
+                <a href="#register" class="btn primary-btn" onclick="openRegistrationModal()">Register Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#events" class="btn secondary-btn">Explore Events</a>
+            </div>
+        </div>
+        
+        <!-- Animated Elements -->
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured <span class="gold-text">Events</span></h2>
+                <p>Discover our diverse lineup of competitions and workshops designed to challenge your skills.</p>
+            </div>
+
+            <div class="events-grid">
+                <!-- Event 1 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Code Clutch</h3>
+                    <p>Competitive programming contest to test your logic and algorithmic problem-solving skills under time pressure.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 10:00 AM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('Code Clutch')">Register Event</button>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>App Development</h3>
+                    <p>Design, build, and showcase innovative mobile or web applications to solve real-world problems.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 02:00 PM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('App Development')">Register Event</button>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-bug"></i></div>
+                    <h3>Debugging</h3>
+                    <p>Navigate through complex codebases to find and fix hidden bugs. Put your troubleshooting skills to the test.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 09:30 AM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('Debugging')">Register Event</button>
+                </div>
+
+                <!-- Event 4 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3>3D Games</h3>
+                    <p>Show off your game development skills by creating or competing in stunning immersive 3D gaming environments.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 01:00 PM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('3D Games')">Register Event</button>
+                </div>
+
+                <!-- Event 5 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <h3>Paper Presentation</h3>
+                    <p>Present your technical research or innovative ideas to our judges. Great for showcasing deep knowledge.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 03:00 PM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('Paper Presentation')">Register Event</button>
+                </div>
+
+                <!-- Event 6 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                    <h3>Web Design Challenge</h3>
+                    <p>Compete to build the most stunning, responsive, and accessible UI within the allotted time.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 11:30 AM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('Web Design Challenge')">Register Event</button>
+                </div>
+
+                <!-- Event 7 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Hardware Expo</h3>
+                    <p>Display your custom IoT, robotics, or hardware projects and compete for the most innovative design.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 10:00 AM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('Hardware Expo')">Register Event</button>
+                </div>
+
+                <!-- Event 8 -->
+                <div class="event-card">
+                    <div class="event-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>E-Sports Tournament</h3>
+                    <p>Join teams and battle it out in popular multiplayer games. Strategy, teamwork, and reflexes needed.</p>
+                    <div class="event-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Apr 1, 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 04:00 PM</span>
+                    </div>
+                    <button class="btn card-btn" onclick="openRegistrationModal('E-Sports Tournament')">Register Event</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Link Section -->
+    <section id="register" class="register-cta">
+        <div class="container text-center">
+            <h2>Ready to <span class="gold-text">Step Up?</span></h2>
+            <p>Secure your spot in the most anticipated management fest of the year.</p>
+            <button class="btn primary-btn pulse" onclick="openRegistrationModal()">Open Registration Form</button>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>MIETW <span class="gold-text">Fest</span></h3>
+                <p>Inspiring excellence in management education and practice. Join us to reshape the future.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-envelope"></i> contact@mietw.edu</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fa-solid fa-location-dot"></i> 123 University Ave, Business Block</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Megha Institute of Engineering and Technology for Womens. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal (Hidden by Default) -->
+    <div id="registrationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeRegistrationModal()">&times;</span>
+            
+            <div class="modal-header">
+                <h2>Event <span class="gold-text">Registration</span></h2>
+                <p>Fill out the details below to complete your registration.</p>
+            </div>
+
+            <!-- Success Message Container -->
+            <div id="successMessage" class="success-message hidden">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Registration Successful!</h3>
+                <p>We have received your details. Check your email for confirmation.</p>
+                <button class="btn primary-btn" onclick="closeRegistrationModal()">Got it</button>
+            </div>
+
+            <form id="registrationForm" onsubmit="handleRegistration(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="studentName">Student Name *</label>
+                        <input type="text" id="studentName" placeholder="John Doe" required>
+                        <small class="error-msg">Please enter your name</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="collegeName">College Name *</label>
+                        <input type="text" id="collegeName" placeholder="e.g. MIETW" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="branch">Branch *</label>
+                        <input type="text" id="branch" placeholder="e.g. Computer Science, ECE" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="year">Year *</label>
+                        <select id="year" required>
+                            <option value="">Select Year</option>
+                            <option value="1">1st Year</option>
+                            <option value="2">2nd Year</option>
+                            <option value="3">3rd Year</option>
+                            <option value="4">4th Year</option>
+                            <option value="pg">Post Graduate</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="123-456-7890" pattern="[0-9]{10}" title="10 digit mobile number" required>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="eventName">Event Name *</label>
+                    <select id="eventName" required>
+                        <option value="">Select an Event</option>
+                        <option value="Code Clutch">Code Clutch</option>
+                        <option value="App Development">App Development</option>
+                        <option value="Debugging">Debugging</option>
+                        <option value="3D Games">3D Games</option>
+                        <option value="Paper Presentation">Paper Presentation</option>
+                        <option value="Web Design Challenge">Web Design Challenge</option>
+                        <option value="Hardware Expo">Hardware Expo</option>
+                        <option value="E-Sports Tournament">E-Sports Tournament</option>
+                        <option value="All Events Pass">All Events Pass</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn submit-btn" id="submitBtn">Submit Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
